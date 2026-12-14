@@ -1,0 +1,9 @@
+lab,algorithm,task,variant,hypothesis,preprocessing,params,fit_seconds,predict_seconds,accuracy,f1_macro,mae,rmse,r2
+2,Logistic / Linear Regression,classification,sklearn baseline,Бейзлайн,raw,"{'C': 1.0, 'max_iter': 3000}",0.026173617000040394,0.00024175499999046224,0.9622222222222222,0.9619897319063684,,,
+2,Logistic / Linear Regression,regression,sklearn baseline,Бейзлайн,raw,{},0.0014383529999690836,0.00012338599998429345,,,41.548506859880604,53.36956671032198,0.48490588894767506
+2,Logistic / Linear Regression,classification,sklearn improved,Стандартизация,scale,"{'C': 1.0, 'max_iter': 3000}",0.010950925999964056,0.00016363700001420511,0.9777777777777777,0.9776411985388958,,,
+2,Logistic / Linear Regression,regression,sklearn improved,Стандартизация,scale,{},0.000432773999989422,5.322999999179956e-05,,,41.548506859880604,53.36956671032196,0.4849058889476754
+2,Logistic / Linear Regression,classification,custom baseline,Бейзлайн,raw,"{'C': 1.0, 'max_iter': 3000}",0.6761191869999834,0.00010587999997824227,0.9622222222222222,0.9619897319063684,,,
+2,Logistic / Linear Regression,classification,custom improved,Стандартизация,scale,"{'C': 1.0, 'max_iter': 3000}",0.6514266369999859,0.00010326599999643804,0.9777777777777777,0.9776428265533514,,,
+2,Logistic / Linear Regression,regression,custom baseline,Бейзлайн,raw,{},0.0003794929999685337,2.169199996160387e-05,,,41.548506859880604,53.36956671032202,0.4849058889476743
+2,Logistic / Linear Regression,regression,custom improved,Стандартизация,scale,{},9.367100000190476e-05,1.2068999978964712e-05,,,41.54850685988059,53.369566710321955,0.4849058889476755

@@ -1,0 +1,9 @@
+lab,algorithm,task,variant,hypothesis,preprocessing,params,fit_seconds,predict_seconds,accuracy,f1_macro,mae,rmse,r2
+3,Decision Tree,classification,sklearn baseline,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.014551025999992362,0.0002873740000381986,0.8244444444444444,0.8227879703823258,,,
+3,Decision Tree,regression,sklearn baseline,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.0019507769999904667,0.00010862399994948646,,,57.549549549549546,76.00094831082139,-0.04456928964287621
+3,Decision Tree,classification,sklearn improved,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.013627509999992071,0.00018778399999064277,0.8244444444444444,0.8227879703823258,,,
+3,Decision Tree,regression,sklearn improved,Ограничение глубины,raw,"{'max_depth': 4, 'min_samples_leaf': 1}",0.0009582779999846025,7.781699997622127e-05,,,46.770105997320364,59.65158675037356,0.35650788165643466
+3,Decision Tree,classification,custom baseline,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.06713437600001271,0.0005644830000051115,0.8177777777777778,0.8172247003314187,,,
+3,Decision Tree,classification,custom improved,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.05586913600001253,0.0005923449999727382,0.8177777777777778,0.8172247003314187,,,
+3,Decision Tree,regression,custom baseline,Бейзлайн,raw,"{'max_depth': None, 'min_samples_leaf': 1}",0.020523130000015044,0.0001890560000106234,,,56.549549549549546,74.63092371647811,-0.0072490462094167984
+3,Decision Tree,regression,custom improved,Ограничение глубины,raw,"{'max_depth': 4, 'min_samples_leaf': 1}",0.0017784070000175234,8.082199997261341e-05,,,47.86019608741046,61.78126264855676,0.3097398671630096

@@ -1,0 +1,9 @@
+lab,algorithm,task,variant,hypothesis,preprocessing,params,fit_seconds,predict_seconds,accuracy,f1_macro,mae,rmse,r2
+1,KNN,classification,sklearn baseline,Бейзлайн,raw,"{'n_neighbors': 5, 'weights': 'uniform', 'p': 2}",0.0010260099999754857,0.03221285199998647,0.9844444444444445,0.9841054854092282,,,
+1,KNN,regression,sklearn baseline,Бейзлайн,raw,"{'n_neighbors': 5, 'weights': 'uniform', 'p': 2}",0.0006002570000305241,0.0010782890000200496,,,56.03963963963964,68.21012051404497,0.15861093287685002
+1,KNN,classification,sklearn improved,"k=3, веса",raw,"{'n_neighbors': 3, 'weights': 'distance', 'p': 2}",0.0009610019999968245,0.004005521999999928,0.9844444444444445,0.9841505190640584,,,
+1,KNN,regression,sklearn improved,"k=11, веса и масштаб",scale,"{'n_neighbors': 11, 'weights': 'distance', 'p': 2}",0.0003299280000419458,0.0009768259999987094,,,43.436973376299505,54.67233221825913,0.4594517921573835
+1,KNN,classification,custom baseline,Бейзлайн,raw,"{'n_neighbors': 5, 'weights': 'uniform', 'p': 2}",0.00018482000001540655,0.1276154560000009,0.9844444444444445,0.9841054854092282,,,
+1,KNN,classification,custom improved,"k=3, веса",raw,"{'n_neighbors': 3, 'weights': 'distance', 'p': 2}",0.00010621000001265202,0.11667017299998861,0.9844444444444445,0.9841505190640584,,,
+1,KNN,regression,custom baseline,Бейзлайн,raw,"{'n_neighbors': 5, 'weights': 'uniform', 'p': 2}",0.00011362099996858888,0.005673913000009634,,,56.03963963963964,68.21012051404497,0.15861093287685002
+1,KNN,regression,custom improved,"k=11, веса и масштаб",scale,"{'n_neighbors': 11, 'weights': 'distance', 'p': 2}",2.683099995692828e-05,0.004810849000023154,,,43.4369733762995,54.67233221825913,0.4594517921573835
